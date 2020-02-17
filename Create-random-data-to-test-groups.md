@@ -40,7 +40,7 @@ event = Event.create(
     os: random_os,
     language_en: language_en,
     language_de: language_de,
-    state: "selected",
+    state: :application_selected,
     attendance_confirmed: true,
     attended: true,
     sequence_number: n,
@@ -60,7 +60,7 @@ end
     blacklisted: false,
     password: "password"
   )
-  
+
   coach = Coach.create(
     user_id: user.id,
     name: "coach#{n}",
