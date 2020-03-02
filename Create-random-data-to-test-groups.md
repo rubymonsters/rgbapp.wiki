@@ -9,7 +9,7 @@ def random_os
   rand(10) % 2 == 0 ? "mac" : "windows"
 end
 
-def random_female
+def random_gender
   rand(10) % 2 == 0 ? true : false
 end
 
@@ -66,7 +66,7 @@ end
     name: "coach#{n}",
     language_en: language_en,
     language_de: language_de,
-    female: random_female,
+    gender: random_gender,
     notifications: true
   )
 
