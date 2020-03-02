@@ -10,7 +10,7 @@ def random_os
 end
 
 def random_gender
-  rand(10) % 2 == 0 ? true : false
+  rand(10) % 2 == 0 ? "female" : "male"
 end
 
 def random_first_time_coaching
