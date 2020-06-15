@@ -29,7 +29,7 @@ event = Event.create(
 )
 
 50.times do |n|
-  language_en = rand(1) == 1
+  language_en = [true, false].sample
   language_de = language_en == false ? true : [true, false].sample
   
   Application.create(
@@ -51,7 +51,7 @@ event = Event.create(
 end
 
 20.times do |n|
-  language_en = rand(1) == 1
+  language_en = [true, false].sample
   language_de = language_en == false ? true : [true, false].sample
 
   user = User.create(
