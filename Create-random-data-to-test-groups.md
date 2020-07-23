@@ -6,7 +6,7 @@ def random_level
 end
 
 def random_os
-  rand(10) % 2 == 0 ? "mac" : "windows"
+  ["mac", "windows", "linux"].sample
 end
 
 def random_gender
@@ -14,7 +14,7 @@ def random_gender
 end
 
 def random_first_time_coaching
-  rand(10) % 2 == 0 ? true : false
+  rand(10) % 2 == 0
 end
 
 event = Event.create(
