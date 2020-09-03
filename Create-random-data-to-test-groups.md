@@ -21,6 +21,7 @@ event = Event.create(
   name: "test event",
   place: "office",
   scheduled_at: Time.now + 4.weeks,
+  installation_get_together_date: Time.now + 4.weeks - 1.day,
   application_start: Time.now,
   application_end: Time.now + 2.weeks,
   confirmation_date: Time.now + 3.weeks,
