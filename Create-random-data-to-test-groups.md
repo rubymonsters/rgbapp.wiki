@@ -57,7 +57,7 @@ end
   user = User.create(
     email: "coach#{n}@email.com",
     admin: false,
-    blacklisted: false,
+    is_blocked: false,
     password: "password"
   )
 
